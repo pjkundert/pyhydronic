@@ -10,3 +10,5 @@ result
 
 # ISO 7730 is a copyrighted (paid) standard; keep a local copy, but don't publish it.  See docs/README.org
 docs/ISO_7730_2005.pdf
+*.aux
+*.tex

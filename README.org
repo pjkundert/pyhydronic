@@ -18,8 +18,8 @@
     Predicted Percentage Dissatisfied (PPD) for any air and radiant temperature, humidity, air
     speed, clothing and activity -- and the air temperature =setpoint= yielding neutral comfort.
 
-  Pure Python with no dependencies, for Python 2.7 and 3.  It has controlled a multi-zone hydronic
-  radiant slab home for over a decade.
+  Pure Python with no dependencies, for Python 2.7 and 3.  It has measured comfort for a multi-zone
+  hydronic radiant slab home for over a decade.
 
 * Install
 
